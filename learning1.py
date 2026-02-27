@@ -1,5 +1,5 @@
 def testnum(n):
-    if n%2==0:
+    if n%4==0:
     print("even")
 else:
     print("odd")
